@@ -1,4 +1,4 @@
-# UtilityHub — Complete MERN Stack Utility Platform
+# UtilityHub - Complete MERN Stack Utility Platform
 
 UtilityHub is a full-stack MERN (MongoDB, Express.js, React.js, Node.js) utility platform providing **53 everyday tools** across **Image Tools (12)**, **PDF Tools (12)**, **QR Code Tools (11)**, and **Developer Tools (18)**—all powered by local open-source JavaScript libraries and browser APIs with **zero paid or external APIs**.
 
